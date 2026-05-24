@@ -1,0 +1,77 @@
+[
+  {
+    "query": "How does self-attention work in transformers?",
+    "relevant_doc": "document_1.txt",
+    "relevant_keywords": ["self-attention", "scaled dot-product", "parallel"]
+  },
+  {
+    "query": "What is the CAP theorem in distributed systems?",
+    "relevant_doc": "document_2.txt",
+    "relevant_keywords": ["CAP theorem", "consistency", "availability", "partition tolerance"]
+  },
+  {
+    "query": "How do GPU warps execute in SIMT model?",
+    "relevant_doc": "document_3.txt",
+    "relevant_keywords": ["warps", "32 threads", "lockstep", "SIMT"]
+  },
+  {
+    "query": "What makes poor chunking harmful for RAG quality?",
+    "relevant_doc": "document_1.txt",
+    "relevant_keywords": ["mixed topics", "embedding", "blurred average", "optimal chunking"]
+  },
+  {
+    "query": "How does Raft compare to Paxos for consensus?",
+    "relevant_doc": "document_2.txt",
+    "relevant_keywords": ["Raft", "Paxos", "understandable", "majority"]
+  },
+  {
+    "query": "What is the role of branch prediction in CPU performance?",
+    "relevant_doc": "document_3.txt",
+    "relevant_keywords": ["branch prediction", "pipeline", "mispredictions", "TAGE"]
+  },
+  {
+    "query": "How does retrieval-augmented generation reduce hallucination?",
+    "relevant_doc": "document_1.txt",
+    "relevant_keywords": ["retrieval-augmented", "hallucination", "grounding", "evidence"]
+  },
+  {
+    "query": "What are the three pillars of observability?",
+    "relevant_doc": "document_2.txt",
+    "relevant_keywords": ["logs", "metrics", "traces", "OpenTelemetry"]
+  },
+  {
+    "query": "Why is memory bandwidth a bottleneck for modern workloads?",
+    "relevant_doc": "document_3.txt",
+    "relevant_keywords": ["memory bandwidth", "DDR5", "sequential", "random access"]
+  },
+  {
+    "query": "What is HNSW and why is it popular for vector search?",
+    "relevant_doc": "document_1.txt",
+    "relevant_keywords": ["HNSW", "recall", "memory cost", "vector"]
+  },
+  {
+    "query": "How do service meshes handle cross-cutting concerns?",
+    "relevant_doc": "document_2.txt",
+    "relevant_keywords": ["service mesh", "sidecar", "load balancing", "circuit breaking"]
+  },
+  {
+    "query": "What are the benefits of chiplet-based CPU designs?",
+    "relevant_doc": "document_3.txt",
+    "relevant_keywords": ["chiplet", "manufacturing yields", "heterogeneous", "Dennard scaling"]
+  },
+  {
+    "query": "How does contrastive training improve embedding quality?",
+    "relevant_doc": "document_1.txt",
+    "relevant_keywords": ["contrastive", "similar texts", "embedding", "dissimilar"]
+  },
+  {
+    "query": "What is event sourcing and how does it differ from CRUD?",
+    "relevant_doc": "document_2.txt",
+    "relevant_keywords": ["event sourcing", "append-only", "temporal queries", "CQRS"]
+  },
+  {
+    "query": "How does quantization improve ML inference throughput?",
+    "relevant_doc": "document_3.txt",
+    "relevant_keywords": ["quantization", "INT8", "INT4", "throughput", "precision"]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "fixed_size": {
+    "precision_at_1": 0.8666666666666667,
+    "precision_at_3": 1.0,
+    "num_chunks": 16,
+    "avg_chunk_tokens": 114.0625,
+    "std_chunk_tokens": 33.0330681855319,
+    "min_chunk_tokens": 17.0,
+    "max_chunk_tokens": 129.0
+  },
+  "recursive": {
+    "precision_at_1": 1.0,
+    "precision_at_3": 1.0,
+    "num_chunks": 23,
+    "avg_chunk_tokens": 79.30434782608695,
+    "std_chunk_tokens": 13.136192230391561,
+    "min_chunk_tokens": 62.0,
+    "max_chunk_tokens": 126.0
+  },
+  "optisplit": {
+    "precision_at_1": 0.9333333333333333,
+    "precision_at_3": 1.0,
+    "num_chunks": 13,
+    "avg_chunk_tokens": 140.30769230769232,
+    "std_chunk_tokens": 17.778053087940567,
+    "min_chunk_tokens": 98.0,
+    "max_chunk_tokens": 163.0
+  }
+}
